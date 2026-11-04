@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-widtAh, initial-scale=1.0">
+    <title>Ucup | Portfolio S1 Sistem Informasi Universitas Budi Luhur</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: {
+                            900: '#080a0f',
+                            800: '#0f141c',
+                            700: '#171f2c',
+                            600: '#253042',
+                        },
+                        accent: {
+                            emerald: '#10b981',
+                            blue: '#3b82f6',
+                            teal: '#14b8a6',
+                            pink: '#ec4899'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Modern Glassmorphism & Micro-interactions */
+        .glass-card {
+            background: rgba(15, 20, 28, 0.75);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-card:hover {
+            border-color: rgba(16, 185, 129, 0.35);
+            box-shadow: 0 10px 30px -10px rgba(16, 185, 129, 0.15);
+        }
+        .glow-accent {
+            box-shadow: 0 0 30px -5px rgba(16, 185, 129, 0.25);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #080a0f;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #171f2c;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #10b981;
+        }
+    </style>
+</head>
+<body class="bg-dark-900 text-slate-300 font-sans antialiased selection:bg-accent-emerald selection:text-dark-900 min-h-screen flex flex-col justify-between">
+
+    <!-- Header & Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-dark-900/80 backdrop-blur-md border-b border-slate-800/60">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#hero" class="text-xl font-bold text-white tracking-tight flex items-center gap-2 group">
+                <span class="w-3 h-3 rounded-full bg-accent-emerald group-hover:scale-125 transition-transform duration-300"></span>
+                <span>Ucup<span class="text-accent-emerald">.</span></span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-400">
+                <a href="#about" class="hover:text-accent-emerald transition-colors duration-200">Tentang</a>
+                <a href="#education" class="hover:text-accent-emerald transition-colors duration-200">Pendidikan</a>
+                <a href="#organization" class="hover:text-accent-emerald transition-colors duration-200">Organisasi</a>
+                <a href="#skills" class="hover:text-accent-emerald transition-colors duration-200">Keahlian</a>
+                <a href="#projects" class="hover:text-accent-emerald transition-colors duration-200">Proyek</a>
+                <a href="#contact" class="hover:text-accent-emerald transition-colors duration-200">Kontak</a>
+            </nav>
+
+            <!-- Social Action Button for HIMASI UBL -->
+            <a href="https://www.instagram.com/himasi_ubl/" target="_blank" rel="noopener noreferrer" 
+               class="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-full bg-gradient-to-r from-pink-500/10 to-purple-500/10 hover:from-pink-500/20 hover:to-purple-500/20 text-pink-400 border border-pink-500/30 transition-all duration-300 transform hover:-translate-y-0.5">
+                <i data-lucide="instagram" class="w-4 h-4 text-pink-400"></i>
+                <span>HIMASI UBL</span>
+            </a>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="menu-btn" class="md:hidden text-slate-300 hover:text-white focus:outline-none" aria-label="Toggle Navigation">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-dark-800 border-b border-slate-800 px-6 py-4 space-y-4 text-sm font-medium">
+            <a href="#about" class="block text-slate-300 hover:text-accent-emerald transition-colors">Tentang</a>
+            <a href="#education" class="block text-slate-300 hover:text-accent-emerald transition-colors">Pendidikan</a>
+            <a href="#organization" class="block text-slate-300 hover:text-accent-emerald transition-colors">Organisasi (HIMASI)</a>
+            <a href="#skills" class="block text-slate-300 hover:text-accent-emerald transition-colors">Keahlian</a>
+            <a href="#projects" class="block text-slate-300 hover:text-accent-emerald transition-colors">Proyek</a>
+            <a href="#contact" class="block text-slate-300 hover:text-accent-emerald transition-colors">Kontak</a>
+            <a href="https://www.instagram.com/himasi_ubl/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-pink-400 font-semibold pt-2 border-t border-slate-800">
+                <i data-lucide="instagram" class="w-4 h-4"></i>
+                <span>Instagram @himasi_ubl</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="flex-grow pt-20">
+
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-[85vh] flex items-center justify-center relative overflow-hidden py-20">
+            <!-- Background Glows -->
+            <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-accent-emerald/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute bottom-10 right-10 w-72 h-72 bg-accent-blue/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-6xl mx-auto px-6 text-center relative z-10">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-accent-emerald text-xs font-medium mb-6">
+                    <span class="w-2 h-2 rounded-full bg-accent-emerald animate-pulse"></span>
+                    Mahasiswa S1 Sistem Informasi &bull; Universitas Budi Luhur
+                </div>
+                
+                <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold text-white tracking-tight mb-6 leading-tight">
+                    Halo, Saya <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent-emerald via-teal-300 to-accent-blue">Ucup</span>
+                </h1>
+                
+                <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-400 font-normal leading-relaxed mb-8">
+                    Berfokus pada analisis sistem informasi, pengelolaan data, dan rekayasa perangkat lunak modern yang efisien, terstruktur, serta berorientasi pada kebutuhan pengguna.
+                </p>
+
+                <!-- Quick Organization Badge Link -->
+                <div class="inline-flex items-center gap-3 px-4 py-2 rounded-xl bg-dark-800/80 border border-slate-700/70 mb-10 text-xs">
+                    <span class="text-slate-400">Aktif di Organisasi Kampus:</span>
+                    <a href="https://www.instagram.com/himasi_ubl/" target="_blank" rel="noopener noreferrer" 
+                       class="text-pink-400 hover:text-pink-300 font-semibold flex items-center gap-1 hover:underline">
+                        <i data-lucide="instagram" class="w-3.5 h-3.5"></i>
+                        @himasi_ubl
+                        <i data-lucide="external-link" class="w-3 h-3 ml-0.5"></i>
+                    </a>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#projects" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-accent-emerald hover:bg-emerald-600 text-dark-900 font-semibold text-sm transition-all duration-300 transform hover:-translate-y-0.5 shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-2">
+                        <span>Lihat Karya & Proyek</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="https://www.instagram.com/himasi_ubl/" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/80 text-white font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2">
+                        <i data-lucide="instagram" class="w-4 h-4 text-pink-400"></i>
+                        <span>Kunjungi HIMASI UBL</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-20 border-t border-slate-800/40">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <!-- Avatar Card -->
+                    <div class="w-full md:w-5/12 flex justify-center">
+                        <div class="relative group">
+                            <div class="absolute -inset-1 bg-gradient-to-r from-accent-emerald via-teal-400 to-accent-blue rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-500"></div>
+                            <div class="relative w-64 h-64 sm:w-72 sm:h-72 rounded-2xl bg-dark-800 border border-slate-700/60 overflow-hidden flex flex-col items-center justify-center p-6 text-center">
+                                <div class="w-24 h-24 rounded-full bg-slate-700/50 border-2 border-accent-emerald flex items-center justify-center mb-4 shadow-inner">
+                                    <i data-lucide="user" class="w-12 h-12 text-accent-emerald"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mb-1">Ucup</h3>
+                                <p class="text-xs text-slate-400 mb-3">Sistem Informasi &bull; UBL</p>
+                                <a href="https://www.instagram.com/himasi_ubl/" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-full bg-pink-500/10 border border-pink-500/20 text-pink-400 text-[11px] font-medium flex items-center gap-1.5 hover:bg-pink-500/20 transition-colors">
+                                    <i data-lucide="instagram" class="w-3 h-3"></i>
+                                    @himasi_ubl
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Description Content -->
+                    <div class="w-full md:w-7/12">
+                        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-6 tracking-tight flex items-center gap-3">
+                            <i data-lucide="compass" class="text-accent-emerald w-7 h-7"></i>
+                            Tentang Saya
+                        </h2>
+                        
+                        <p class="text-slate-300 leading-relaxed mb-4 text-sm sm:text-base">
+                            Saya adalah mahasiswa program studi <strong class="text-white">S1 Sistem Informasi di Universitas Budi Luhur</strong> yang memiliki ketertarikan kuat dalam perancangan arsitektur sistem, pengelolaan basis data, dan pengembangan aplikasi berbasis web.
+                        </p>
+                        
+                        <p class="text-slate-400 leading-relaxed mb-6 text-sm sm:text-base">
+                            Perjalanan pendidikan saya berawal dari <strong class="text-slate-300">SMA Budi Luhur</strong>. Berbekal pemikiran analitis dan nilai-nilai kebudayaan luhur, kini saya terus mengasah keahlian teknis dan berorganisasi aktif di lingkungan kampus.
+                        </p>
+
+                        <!-- Key Highlights Grid -->
+                        <div class="grid grid-cols-2 gap-4 pt-2">
+                            <div class="glass-card p-4 rounded-xl">
+                                <span class="text-accent-emerald font-bold text-lg block mb-1">Analisis Sistem</span>
+                                <span class="text-slate-400 text-xs">Perancangan Alur & Diagram UML</span>
+                            </div>
+                            <div class="glass-card p-4 rounded-xl">
+                                <span class="text-accent-teal font-bold text-lg block mb-1">Pengelolaan Data</span>
+                                <span class="text-slate-400 text-xs">Struktur Query SQL & Database</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-20 bg-dark-800/30 border-t border-slate-800/40">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="text-center max-w-xl mx-auto mb-16">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3 flex items-center justify-center gap-3">
+                        <i data-lucide="graduation-cap" class="text-accent-emerald w-7 h-7"></i>
+                        Riwayat Pendidikan
+                    </h2>
+                    <p class="text-slate-400 text-sm">Jejak akademis yang melandasi pengetahuan dan kompetensi saya di bidang Sistem Informasi.</p>
+                </div>
+
+                <!-- Timeline -->
+                <div class="max-w-3xl mx-auto relative border-l-2 border-slate-800 pl-6 sm:pl-8 space-y-12">
+                    
+                    <!-- Timeline Item 1 (University) -->
+                    <div class="relative group">
+                        <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-dark-900 border-2 border-accent-emerald group-hover:scale-125 transition-transform duration-300"></div>
+                        
+                        <div class="glass-card p-6 sm:p-8 rounded-2xl transition-all duration-300">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                                <h3 class="text-lg sm:text-xl font-bold text-white">Universitas Budi Luhur</h3>
+                                <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-accent-emerald text-xs font-semibold w-fit">
+                                    Sekarang (Mahasiswa Aktif)
+                                </span>
+                            </div>
+                            <p class="text-accent-teal font-medium text-sm mb-3">S1 - Program Studi Sistem Informasi</p>
+                            <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                                Berfokus pada analisis kebutuhan bisnis, rekayasa perangkat lunak, perancangan basis data relasional, tata kelola teknologi informasi, serta aktif berpartisipasi dalam organisasi mahasiswa Sistem Informasi (HIMASI UBL).
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 (High School) -->
+                    <div class="relative group">
+                        <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-dark-900 border-2 border-slate-600 group-hover:border-accent-emerald transition-colors duration-300"></div>
+                        
+                        <div class="glass-card p-6 sm:p-8 rounded-2xl transition-all duration-300">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                                <h3 class="text-lg sm:text-xl font-bold text-white">SMA Budi Luhur</h3>
+                                <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-400 text-xs font-medium w-fit">
+                                    Lulus
+                                </span>
+                            </div>
+                            <p class="text-slate-400 font-medium text-sm mb-3">Sekolah Menengah Atas</p>
+                            <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                                Mempelajari ilmu pengetahuan alam dan logika matematika, serta membentuk karakter berdasarkan kecerdasan dan Budi Luhur.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Organization Section (Featured HIMASI UBL Link) -->
+        <section id="organization" class="py-20 border-t border-slate-800/40">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="glass-card p-8 sm:p-12 rounded-3xl relative overflow-hidden">
+                    <div class="absolute -right-10 -bottom-10 w-64 h-64 bg-pink-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                    
+                    <div class="flex flex-col md:flex-row items-center justify-between gap-8 relative z-10">
+                        <div class="space-y-4 max-w-2xl">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-pink-500/10 border border-pink-500/20 text-pink-400 text-xs font-semibold">
+                                <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                                Organisasi Mahasiswa
+                            </div>
+                            <h3 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                                HIMASI UBL (Himpunan Mahasiswa Sistem Informasi)
+                            </h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">
+                                Wadah pengembangan potensi, kepemimpinan, dan kreativitas mahasiswa Sistem Informasi Universitas Budi Luhur. Mari terhubung dan pantau kegiatan akademik maupun non-akademik terbaru kami.
+                            </p>
+                        </div>
+
+                        <div class="w-full md:w-auto flex-shrink-0">
+                            <a href="https://www.instagram.com/himasi_ubl/" target="_blank" rel="noopener noreferrer" 
+                               class="w-full sm:w-auto px-6 py-4 rounded-xl bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white font-bold text-sm shadow-lg shadow-pink-500/25 transition-all duration-300 flex items-center justify-center gap-3">
+                                <i data-lucide="instagram" class="w-5 h-5"></i>
+                                <span>Kunjungi @himasi_ubl</span>
+                                <i data-lucide="external-link" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 bg-dark-800/30 border-t border-slate-800/40">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="text-center max-w-xl mx-auto mb-16">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3 flex items-center justify-center gap-3">
+                        <i data-lucide="code" class="text-accent-emerald w-7 h-7"></i>
+                        Keahlian & Kemampuan
+                    </h2>
+                    <p class="text-slate-400 text-sm">Kemampuan teknis dan pemodelan sistem yang sedang dikembangkan.</p>
+                </div>
+
+                <!-- Skill Cards Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    
+                    <div class="glass-card p-5 rounded-xl space-y-3">
+                        <div class="flex items-center gap-3">
+                            <div class="p-2.5 rounded-lg bg-emerald-500/10 text-accent-emerald">
+                                <i data-lucide="layout-grid" class="w-5 h-5"></i>
+                            </div>
+                            <h4 class="text-sm font-semibold text-white">Analisis Sistem</h4>
+                        </div>
+                        <p class="text-xs text-slate-400">Pemodelan UML, Use Case Diagram, DFD & Flowchart bisnis.</p>
+                    </div>
+
+                    <div class="glass-card p-5 rounded-xl space-y-3">
+                        <div class="flex items-center gap-3">
+                            <div class="p-2.5 rounded-lg bg-blue-500/10 text-accent-blue">
+                                <i data-lucide="database" class="w-5 h-5"></i>
+                            </div>
+                            <h4 class="text-sm font-semibold text-white">SQL & Basis Data</h4>
+                        </div>
+                        <p class="text-xs text-slate-400">Pengelolaan MySQL, Relational Database, DDL/DML query.</p>
+                    </div>
+
+                    <div class="glass-card p-5 rounded-xl space-y-3">
+                        <div class="flex items-center gap-3">
+                            <div class="p-2.5 rounded-lg bg-teal-500/10 text-accent-teal">
+                                <i data-lucide="code-2" class="w-5 h-5"></i>
+                            </div>
+                            <h4 class="text-sm font-semibold text-white">HTML & Tailwind</h4>
+                        </div>
+                        <p class="text-xs text-slate-400">Pembuatan tampilan web modern, bersih, dan responsif.</p>
+                    </div>
+
+                    <div class="glass-card p-5 rounded-xl space-y-3">
+                        <div class="flex items-center gap-3">
+                            <div class="p-2.5 rounded-lg bg-indigo-500/10 text-indigo-400">
+                                <i data-lucide="figma" class="w-5 h-5"></i>
+                            </div>
+                            <h4 class="text-sm font-semibold text-white">UI/UX Prototyping</h4>
+                        </div>
+                        <p class="text-xs text-slate-400">Wireframing antarmuka pengguna berbasis Figma.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="py-20 border-t border-slate-800/40">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="mb-12">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-2 flex items-center gap-3">
+                        <i data-lucide="folder-kanban" class="text-accent-emerald w-7 h-7"></i>
+                        Proyek & Studi Kasus
+                    </h2>
+                    <p class="text-slate-400 text-sm">Dokumentasi hasil perancangan sistem dan studi akademis.</p>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    
+                    <!-- Project Card 1 -->
+                    <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group">
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center text-accent-emerald">
+                                    <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                                </div>
+                                <span class="text-[11px] text-slate-500 font-mono">2024</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-accent-emerald transition-colors mb-2">
+                                Perancangan Sistem Inventaris Toko
+                            </h3>
+                            <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-6">
+                                Analisis kebutuhan dan pembuatan diagram UML untuk pengelolaan stok barang serta laporan persediaan terotomatisasi.
+                            </p>
+                        </div>
+                        <div class="px-6 pb-6 pt-0 flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px]">System Analysis</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px]">UML</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px]">MySQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group">
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="w-10 h-10 rounded-xl bg-blue-500/10 flex items-center justify-center text-accent-blue">
+                                    <i data-lucide="layout" class="w-5 h-5"></i>
+                                </div>
+                                <span class="text-[11px] text-slate-500 font-mono">2024</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-accent-blue transition-colors mb-2">
+                                Prototype Portal Informasi Akademik
+                            </h3>
+                            <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-6">
+                                Desain antarmuka responsif bagi mahasiswa untuk melihat jadwal kuliah, pengumuman kampus, dan ketersediaan ruang kelas.
+                            </p>
+                        </div>
+                        <div class="px-6 pb-6 pt-0 flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px]">Figma</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px]">UI/UX</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px]">Tailwind</span>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 -->
+                    <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group">
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="w-10 h-10 rounded-xl bg-teal-500/10 flex items-center justify-center text-accent-teal">
+                                    <i data-lucide="database" class="w-5 h-5"></i>
+                                </div>
+                                <span class="text-[11px] text-slate-500 font-mono">2023</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-accent-teal transition-colors mb-2">
+                                Skema Database Sistem Transaksi
+                            </h3>
+                            <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-6">
+                                Perancangan struktur relasi tabel (ERD), normalisasi data, dan optimasi query penarikan data laporan bulanan.
+                            </p>
+                        </div>
+                        <div class="px-6 pb-6 pt-0 flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px]">Database</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px]">SQL</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px]">ERD</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-dark-800/30 border-t border-slate-800/40">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    
+                    <!-- Left Contact Info -->
+                    <div>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-4">
+                            Mari Terhubung
+                        </h2>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-8">
+                            Ingin berdiskusi seputar Sistem Informasi, proyek akademik, atau kegiatan HIMASI Universitas Budi Luhur? Kirimkan pesan Anda melalui formulir berikut.
+                        </p>
+
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4 p-3 rounded-xl bg-dark-800/50 border border-slate-800">
+                                <div class="w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center text-accent-emerald">
+                                    <i data-lucide="mail" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400">Email Utama</p>
+                                    <p class="text-sm font-medium text-white">ucup@student.budiluhur.ac.id</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 p-3 rounded-xl bg-dark-800/50 border border-slate-800">
+                                <div class="w-10 h-10 rounded-lg bg-pink-500/10 flex items-center justify-center text-pink-400">
+                                    <i data-lucide="instagram" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400">Himpunan Mahasiswa (HIMASI UBL)</p>
+                                    <a href="https://www.instagram.com/himasi_ubl/" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-pink-400 hover:underline flex items-center gap-1">
+                                        instagram.com/himasi_ubl
+                                        <i data-lucide="external-link" class="w-3 h-3"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 p-3 rounded-xl bg-dark-800/50 border border-slate-800">
+                                <div class="w-10 h-10 rounded-lg bg-blue-500/10 flex items-center justify-center text-accent-blue">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400">Lokasi Kampus</p>
+                                    <p class="text-sm font-medium text-white">Universitas Budi Luhur, Jakarta</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Contact Form -->
+                    <div class="glass-card p-6 sm:p-8 rounded-2xl">
+                        <div id="form-message" class="hidden mb-4 p-3 rounded-xl text-xs font-medium"></div>
+
+                        <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-xs font-semibold text-slate-300 mb-1.5">Nama Lengkap</label>
+                                <input type="text" id="name" required placeholder="Masukkan nama Anda" class="w-full px-4 py-3 rounded-xl bg-dark-900/80 border border-slate-700/80 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-accent-emerald transition-colors">
+                            </div>
+
+                            <div>
+                                <label for="email" class="block text-xs font-semibold text-slate-300 mb-1.5">Alamat Email</label>
+                                <input type="email" id="email" required placeholder="nama@email.com" class="w-full px-4 py-3 rounded-xl bg-dark-900/80 border border-slate-700/80 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-accent-emerald transition-colors">
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-xs font-semibold text-slate-300 mb-1.5">Pesan</label>
+                                <textarea id="message" rows="4" required placeholder="Tuliskan pesan Anda..." class="w-full px-4 py-3 rounded-xl bg-dark-900/80 border border-slate-700/80 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-accent-emerald transition-colors resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-3.5 rounded-xl bg-accent-emerald hover:bg-emerald-600 text-dark-900 font-bold text-sm transition-all duration-300 shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-2">
+                                <span>Kirim Pesan</span>
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-800/60 bg-dark-900">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+            <p>&copy; 2026 Ucup &bull; S1 Sistem Informasi Universitas Budi Luhur</p>
+            <a href="https://www.instagram.com/himasi_ubl/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 text-pink-400 hover:text-pink-300 transition-colors">
+                <i data-lucide="instagram" class="w-4 h-4"></i>
+                <span>@himasi_ubl</span>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle Logic
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close Mobile Menu on Link Click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Contact Form Submission Handler
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const messageBox = document.getElementById('form-message');
+            
+            messageBox.className = "mb-4 p-3 rounded-xl text-xs font-medium bg-emerald-500/10 text-accent-emerald border border-emerald-500/20";
+            messageBox.textContent = "Pesan Anda berhasil dikirim! Terima kasih telah menghubungi Ucup.";
+            messageBox.classList.remove('hidden');
+
+            document.getElementById('contact-form').reset();
+
+            setTimeout(() => {
+                messageBox.classList.add('hidden');
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
