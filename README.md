@@ -1,42 +1,45 @@
 [![Engineered By](https://img.shields.io/badge/Engineered%20By-Dwi%20Suryo%20Nugroho-1E3A5F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dwisuryon123-hub)
 
-# Website Portofolio Pribadi — S1 Sistem Informasi UBL
+# Modern Web Portfolio — Vibe Coding Edition
 
-![HTML5](https://img.shields.io/badge/HTML5-Semantic%20UI-2B6CB0?style=for-the-badge&logo=html5&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-Responsive%20UI-0F766E?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-DOM%20%26%20Icons-1E293B?style=for-the-badge&logo=javascript&logoColor=white)
-[![Instagram](https://img.shields.io/badge/HIMASI%20UBL-Tutorial%20Reels-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/reel/DhZrvmhzHyP/)
-![Source Code](https://img.shields.io/badge/Repository-Template%20%26%20Showcase-10B981?style=for-the-badge)
+![Vibe Coding](https://img.shields.io/badge/Workflow-Vibe%20Coding-7C3AED?style=for-the-badge&logo=sparkles&logoColor=white)
+![Responsive UI](https://img.shields.io/badge/UI%2FUX-Responsive%20Dark%20Mode-0F766E?style=for-the-badge)
+[![Instagram](https://img.shields.io/badge/HIMASI%20UBL-Watch%20Reels-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/reel/DhZrvmhzHyP/)
+![Hosting](https://img.shields.io/badge/Deployment-Free%20Hosting%20Ready-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-> **Frontend Engineering & Educational Showcase by Dwi Suryo Nugroho**  
-> *Responsive Personal Portfolio Template, Modern Dark Glassmorphism UI, & Free Hosting Tutorial Material for HIMASI Universitas Budi Luhur*
-
----
-
-## Ringkasan Proyek
-
-**Website Portofolio Pribadi** ini adalah aplikasi web statis berbasis *single-page architecture* yang dirancang untuk mempresentasikan profil akademik, keahlian teknis, pengalaman organisasi di **HIMASI Universitas Budi Luhur**, serta studi kasus proyek di bidang Sistem Informasi secara ringkas dan profesional.
-
-Antarmuka dibangun menggunakan **HTML5**, **Tailwind CSS (CDN)**, dan **Lucide Icons** dengan pendekatan *Zero-Build Setup* agar ringan, responsif di berbagai ukuran layar, dan mudah dikustomisasi oleh pemula. Repositori ini juga menjadi materi pendamping resmi untuk konten edukasi **Tutorial: Cara Membuat Website Portofolio dan Hosting Gratis** yang dipublikasikan melalui Instagram Reels `@himasi_ubl`.
-
-🎥 **Tutorial Lengkap (Reels):** [https://www.instagram.com/reel/DhZrvmhzHyP/](https://www.instagram.com/reel/DhZrvmhzHyP/)
+> **Built Live with Vibe Coding by Dwi Suryo Nugroho**  
+> *From Idea to Live Website — A Creative Showcase & Educational Initiative for HIMASI Universitas Budi Luhur*
 
 ---
 
-## Kapabilitas Utama
+## Tentang Proyek Ini
 
-- **Modern Dark Glassmorphism & Design System:** Menggunakan palet warna gelap (`#080a0f`–`#253042`) dengan aksen emerald/teal/blue, tipografi **Plus Jakarta Sans**, efek *backdrop blur*, *glow accent*, dan *custom scrollbar*.
-- **Adaptive Navigation & Smooth Scroll:** Header *fixed* yang terintegrasi dengan navigasi lintas bagian (*Tentang*, *Pendidikan*, *Organisasi*, *Keahlian*, *Proyek*, dan *Kontak*) serta *mobile navigation drawer* responsif.
-- **Structured Profile & Academic Timeline:** Penyajian identitas diri, latar belakang pendidikan (*Universitas Budi Luhur* & *SMA Budi Luhur*) dalam format *timeline* interaktif, serta ringkasan kompetensi inti.
-- **Organization Integration (`HIMASI UBL`):** Bagian khusus dan tautan akses cepat menuju akun resmi Himpunan Mahasiswa Sistem Informasi Universitas Budi Luhur (`@himasi_ubl`).
-- **Modular Portfolio & Skills Showcase:** Grid kartu responsif untuk menampilkan kemampuan teknis (*Analisis Sistem*, *SQL & Basis Data*, *HTML & Tailwind*, *UI/UX Prototyping*) dan dokumentasi studi kasus proyek lengkap dengan label *tech stack*.
-- **Zero-Build Deployment Ready:** Seluruh styling dan ikon dimuat melalui CDN tanpa memerlukan instalasi *package manager* (`npm`), sehingga siap di-*deploy* gratis ke platform seperti GitHub Pages atau Vercel.
+Proyek ini adalah bukti nyata bahwa membangun **website portofolio yang modern, estetik, dan siap tayang (live)** kini tidak lagi terhalang oleh kerumitan teknis. Dibangun secara langsung (*live coding*) menggunakan pendekatan **Vibe Coding**, repositori ini hadir untuk memicu kreativitas—memungkinkan siapa pun menuangkan ide, karakter, dan identitas personalnya ke dalam wujud web yang profesional tanpa batas.
+
+Tidak ada aturan kaku dalam berkarya. Kamu bebas berekspresi, memodifikasi gaya visual, dan membangun *personal branding* versi terbaikmu sendiri secara cepat dan terarah.
+
+🎥 **Tonton Sesi & Tutorial Lengkapnya (Instagram Reels):**  
+[Cara Membuat Website Portofolio dan Hosting Gratis (@himasi_ubl)](https://www.instagram.com/reel/DhZrvmhzHyP/)
 
 ---
 
-## Struktur Repositori
+## Nilai Utama & Keunggulan
 
-```text
-portofolio/
-├── index.html          # Entry point utama: struktur HTML5, konfigurasi Tailwind, CSS kustom, & seluruh section UI
-└── README.md           # Dokumentasi teknis proyek & referensi tutorial HIMASI UBL
+- **Vibe-First Creative Workflow:** Mengedepankan eksplorasi ide, estetika, dan kecepatan eksekusi—cocok untuk mahasiswa, kreator, maupun pemula yang ingin langsung melihat hasil nyata.
+- **High-Impact Modern Aesthetic:** Dirancang dengan pendekatan visual masa kini (elegan, bersih, dan responsif) agar *personal branding* tampil menonjol di semua perangkat.
+- **Limitless Customization:** Bukan sekadar template kaku—konsepnya fleksibel untuk dikembangkan sesuai *taste*, jurusan, maupun bidang keahlian masing-masing.
+- **Instant Online Presence:** Siap dipublikasikan secara online menggunakan layanan *hosting* gratis sehingga tautan portofolio bisa langsung dibagikan ke CV, LinkedIn, atau media sosial.
+
+---
+
+## Kolaborasi & Komunitas
+
+Inisiatif edukasi ini dipersembahkan bersama **Himpunan Mahasiswa Sistem Informasi Universitas Budi Luhur (HIMASI UBL)** sebagai wujud nyata semangat **#MomentumUntukBerkarya**—mendorong setiap mahasiswa untuk berani mulai, bereksperimen, dan memiliki karya digital yang bisa dibanggakan.
+
+- **Instagram:** [@himasi_ubl](https://www.instagram.com/himasi_ubl/)
+- **TikTok:** `@himasi.ubl`
+- **Email:** `himasi@budiluhur.ac.id`
+
+---
+
+> *“Jangan tunggu sempurna untuk mulai berkarya. Mulai dari vibe yang kamu punya, tuangkan jadi nyata.”*
